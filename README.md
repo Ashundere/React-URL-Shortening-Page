@@ -11,8 +11,11 @@ Using Bitly API, this page will take a given input URL and shorten it to a Bitly
 Note to Tester: I may be at my monthly limit on Bitly. I used the following links to test, and they shouldn't count towards my monthly limit:
 
 https://facebook.com
+
 https://www.facebook.com
+
 https://google.com
+
 https:www.google.com
 
 ### Link
