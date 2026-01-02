@@ -1,5 +1,6 @@
 
 import './App.css'
+import { AppProviders } from './components/appProviders'
 import BoostBar from './components/BoostBar'
 import Cards from './components/cards'
 import CTA from './components/CTA'
@@ -15,14 +16,16 @@ function App() {
   return (
     <>
     <div className="upper-body">
-      <Header/>
-      <CTA/>
-      <ShorteningBar/>
-      <LinkList/>
-      <Statistics/>
-      <Cards/>
-      <BoostBar/>
-      <Footer/>
+      <AppProviders>
+        <Header/>
+        <CTA/>
+        <ShorteningBar/>
+        <LinkList/>
+        <Statistics/>
+        <Cards/>
+        <BoostBar/>
+        <Footer/>
+      </AppProviders>
     </div>
     </>
   )

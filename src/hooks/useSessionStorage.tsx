@@ -22,7 +22,7 @@ export function useSessionStorage<T>(key: string, initialValue: T) {
         window.sessionStorage.setItem(key, JSON.stringify(valueToStore));
       }
     } catch (error) {
-      console.warn(`Error setting localStorage key "${key}":`, error);
+      console.warn(`Error setting sessionStorage key "${key}":`, error);
     }
   }, [key, storedValue]);
 
