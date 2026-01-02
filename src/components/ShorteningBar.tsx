@@ -16,6 +16,11 @@ export default function ShorteningBar() {
      setIsValid(URL.canParse(formData))
     }
   };
+  const handleChange: React.ChangeEventHandler<HTMLInputElement> =(e) =>{
+    let newValue = e.target.value
+    setFormData(e.target.value)
+    setIsValid(URL.canParse(formData))
+  }
     useEffect(() => {
     if (data && data.link) {
       addUrl(data.id, data.long_url, data.link);
@@ -28,7 +33,7 @@ export default function ShorteningBar() {
         type="url" 
         placeholder="Shorten a link here..."
         value={formData} 
-        onChange={(e) => setFormData(e.target.value)} 
+        onChange={handleChange} 
       />
       <button onClick={handleShorten} disabled={loading}>
         {loading ? "Loading..." : "Shorten It!"}
