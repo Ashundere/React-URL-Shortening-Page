@@ -16,7 +16,6 @@ export default function ShorteningBar() {
      setIsValid(URL.canParse(formData))
     }
   };
-
     useEffect(() => {
     if (data && data.link) {
       addUrl(data.id, data.long_url, data.link);
@@ -34,6 +33,7 @@ export default function ShorteningBar() {
       <button onClick={handleShorten} disabled={loading}>
         {loading ? "Loading..." : "Shorten It!"}
       </button>
+      {error && <span id="url-input-error">{error}</span>}
       {!isValid && <span id="url-input-error">Please type a link</span>}
     </div>
   );
