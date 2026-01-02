@@ -1,6 +1,6 @@
 import { useMemo, type ReactNode } from "react";
 import { useSessionStorage } from "../hooks/useSessionStorage";
-import UrlContext from "../context/urlContext";
+import UrlContext from "../context/UrlContext";
 import type { Url } from "../types";
 
 

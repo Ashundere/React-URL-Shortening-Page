@@ -1,5 +1,5 @@
 import { useContext, useState } from "react"
-import UrlContext from "../context/urlContext"
+import UrlContext from "../context/UrlContext"
 import type { Url } from "../types"
 
 export default function LinkList() {
