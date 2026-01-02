@@ -1,3 +1,7 @@
+import facebookicon from "../images/icon-facebook.svg"
+import twittericon from "../images/icon-twitter.svg"
+import pinteresticon from "../images/icon-pinterest.svg"
+import instagramicon from "../images/icon-instagram.svg"
 export default function Footer() {
 
 
@@ -25,10 +29,10 @@ export default function Footer() {
       <p>Contact</p>
     </div>
     <div className="icons">
-      <img src="images/icon-facebook.svg"/>
-      <img src="images/icon-twitter.svg"/>
-      <img src="images/icon-pinterest.svg"/>
-      <img src="images/icon-instagram.svg"/>
+      <img src={facebookicon}/>
+      <img src={twittericon}/>
+      <img src={pinteresticon}/>
+      <img src={instagramicon}/>
     </div>
   </footer>
     )

@@ -1,5 +1,6 @@
 
-
+import logo from "../images/logo.svg"
+import dropdown from "../images/dropdown.png"
 export default function Header() {
 
 
@@ -7,7 +8,7 @@ export default function Header() {
     return(
     <header role="banner" className="header">
       <div className="front-header">
-        <img src="images/logo.svg" alt="Shortly logo"/>
+        <img src={logo} alt="Shortly logo"/>
         <h5>Features</h5>
         <h5>Pricing</h5>
         <h5>Resources</h5>
@@ -16,7 +17,7 @@ export default function Header() {
         <h5>Login</h5>
         <button className="sign-up-btn" id="sign-up-btn">Sign Up</button>
         <div className="dropdown">
-          <img src="images/dropdown.png" alt="a dropdown icon"/>
+          <img src={dropdown} alt="a dropdown icon"/>
           <div className="dropdown-content">
             <p>Features</p>
             <p>Pricing</p>

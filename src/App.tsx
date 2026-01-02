@@ -14,6 +14,7 @@ function App() {
 
   return (
     <>
+    <div className="upper-body">
       <Header/>
       <CTA/>
       <ShorteningBar/>
@@ -22,6 +23,7 @@ function App() {
       <Cards/>
       <BoostBar/>
       <Footer/>
+    </div>
     </>
   )
 }

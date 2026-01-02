@@ -14,7 +14,7 @@ body{
     margin-left: 100px;
     margin-right: 100px;
     margin-bottom: 100px;
-    gap: 30px;
+    /* gap: 30px; */
 }
 .header{
     display: flex;
@@ -46,11 +46,12 @@ body{
 }
 .back-header button{
     width: 80px;
-    height: 30px;
+    height: 45px;
     background-color: hsl(180, 66%, 49%);
     border-radius: 15px;
     border-color: hsl(180, 66%, 49%);
     color:white;
+    font-size: smaller;
 }
 
 .back-header button:hover{
@@ -120,11 +121,12 @@ body{
 }
 .CTA button {
     width: 100px;
-    height: 30px;
+    height: 45px;
     background-color: hsl(180, 66%, 49%);
     border-radius: 15px;
     border-color: hsl(180, 66%, 49%);
     color:white;
+    font-size: smaller;
 }
 .CTA button:hover{
     background-color: rgb(157, 243, 243);
@@ -163,6 +165,7 @@ body{
     border-color: hsl(180, 66%, 49%);
     color:white;
     align-self: center;
+    font-size: smaller;
 }
 .shorten-bar button:hover{
     background-color: rgb(157, 243, 243);
@@ -278,6 +281,7 @@ body{
     text-align: center;
     width:auto;
     height: 250px;
+    /* margin-bottom: 30px; */
 }
 .customizable img{
     background-color: hsl(257, 27%, 26%);
@@ -293,18 +297,21 @@ body{
     display: flex;
     flex-direction: column;
     text-align: center ;
+    font-size: small;
     align-items: center;
     justify-content: center;
-    height: 175px;
+    height: 200px;
     width: 100%;
     background-color: hsl(257, 27%, 26%);
     color: white;
     background-image: url(images/bg-boost-desktop.svg);
     background-size: cover ;
+    margin-top: 60px;
 }
 
 .boost-bar button{
-    width: 100px;
+
+    width: 200px;
     height: 30px;
     background-color: hsl(180, 66%, 49%);
     border-radius: 15px;

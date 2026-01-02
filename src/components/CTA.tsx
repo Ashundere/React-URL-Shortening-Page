@@ -1,3 +1,6 @@
+
+import CTAimage from "../images/illustration-working.svg"
+
 export default function CTA() {
 
 
@@ -10,7 +13,7 @@ export default function CTA() {
       on how your links are performing.</p>
         <button className="CTA-Btn" id="CTA-Btn">Get Started</button>
       </div>
-      <img src="images/illustration-working.svg" alt="image of a person sitting at a desk with a computer"/>
+      <img src={CTAimage} alt="image of a person sitting at a desk with a computer"/>
     </div>
     )
 }
