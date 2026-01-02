@@ -19,7 +19,7 @@ https://google.com
 https://www.google.com
 
 ### Link
-https://ashundere.github.io/
+https://ashundere.github.io/React-URL-Shortening-Page/
 
 ### Dependencies
 None!
