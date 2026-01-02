@@ -17,7 +17,6 @@ export default function ShorteningBar() {
     }
   };
   const handleChange: React.ChangeEventHandler<HTMLInputElement> =(e) =>{
-    let newValue = e.target.value
     setFormData(e.target.value)
     setIsValid(URL.canParse(formData))
   }
