@@ -16,7 +16,7 @@ https://www.facebook.com
 
 https://google.com
 
-https:www.google.com
+https://www.google.com
 
 ### Link
 https://ashundere.github.io/
