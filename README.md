@@ -1,73 +1,40 @@
-# React + TypeScript + Vite
+# Url Shortening Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This page will shorten given urls using Bitly API.
 
-Currently, two official plugins are available:
+### Description
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Using Bitly API, this page will take a given input URL and shorten it to a Bitly url. It will also display both the original and the shortened url underneath the form. There you can copy the shortened url by pressing the copy button next to it. Even when refreshing the page, the previous urls can be accessed via sessionStorage.
 
-## React Compiler
+## Getting Started
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+### Link
+https://ashundere.github.io/
 
-## Expanding the ESLint configuration
+### Dependencies
+None!
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Authors
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Devon Jones
+Github: [@Ashundere](https://github.com/Ashundere)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Version History
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+0.1
+-Initial Release
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Acknowledgments
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+JS MDN: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+
+W3Schools: https://www.w3schools.com/
+
+Frontend Mentor: https://www.frontendmentor.io/challenges/url-shortening-api-landing-page-2ce3ob-G
+
+Bitly Developer: https://dev.bitly.com/docs/getting-started/introduction/
+
+## Reflection
+
+I started out by converting my original css and html into components and jsx. Then I created contexts, types, and an approvider component to handle all of my data and functions. Afterwards, I added functionality to the components themselves. This required me to use my context to save the links created by the shortening bar. I used custom hooks to fetch the data and save it to session storage. Then I mapped through the list of saved urls in my session storage to display them directly on the page.

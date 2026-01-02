@@ -6,12 +6,14 @@ import UrlContext from "../context/urlContext";
 
 export default function ShorteningBar() {
   const [formData, setFormData] = useState<string>("");
+  const [isValid, setIsValid] = useState(true)
   const { data, loading, error, triggerFetch } = useFetch<any>();
   const { addUrl}= useContext(UrlContext)
 
   const handleShorten = () => {
     if (formData.trim()) {
      triggerFetch(formData); 
+     setIsValid(URL.canParse(formData))
     }
   };
 
@@ -24,7 +26,7 @@ export default function ShorteningBar() {
   return (
     <div className="shorten-bar">
       <input 
-        type="text" 
+        type="url" 
         placeholder="Shorten a link here..."
         value={formData} 
         onChange={(e) => setFormData(e.target.value)} 
@@ -32,10 +34,7 @@ export default function ShorteningBar() {
       <button onClick={handleShorten} disabled={loading}>
         {loading ? "Loading..." : "Shorten It!"}
       </button>
-      {error && <span id="url-input-error">{error}</span>}
-      {/* <div>
-        {data?.link && <p>Shortened: {data.link}</p>}
-      </div> */}
+      {!isValid && <span id="url-input-error">Please type a link</span>}
     </div>
   );
 }
